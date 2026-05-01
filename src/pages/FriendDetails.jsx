@@ -1,4 +1,4 @@
-// src/pages/FriendDetails.jsx
+
 import { useParams, useNavigate } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import friendsData from '../data/friends.json';
@@ -78,24 +78,23 @@ function FriendDetails() {
         <div className="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden">
           <div className="flex flex-col md:flex-row">
             
-            {/* বাম কলাম - নতুন ক্রম */}
             <div className="md:w-1/2 p-6 border-b md:border-b-0 md:border-r border-gray-100 text-center">
-              {/* প্রোফাইল ছবি */}
+              
               <div className="flex justify-center mb-4">
                 <img src={friend.picture} alt={friend.name} className="w-24 h-24 rounded-full object-cover border-4 border-white shadow-md" />
               </div>
               
-              {/* নাম */}
+              
               <h2 className="text-2xl font-bold text-gray-900 mb-3">{friend.name}</h2>
               
-              {/* স্ট্যাটাস ব্যাজ (Overdue, Almost Due, On Track) */}
+              
               <div className="flex items-center justify-center mb-4">
                 <span className={`inline-block px-4 py-1.5 text-sm font-semibold rounded-2xl ${statusBadge.bg} ${statusBadge.textColor}`}>
                   {statusBadge.text}
                 </span>
               </div>
               
-              {/* ট্যাগ (COLLEGE, CLOSE FRIEND - সবুজ ব্যাকগ্রাউন্ড) */}
+            
               <div className="flex flex-wrap justify-center gap-2 mb-6">
                 {friend.tags.map((tag, idx) => (
                   <span key={idx} className="text-xs bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full font-medium">
@@ -104,19 +103,18 @@ function FriendDetails() {
                 ))}
               </div>
               
-              {/* বায়ো */}
+          
               <div className="bg-gray-50 rounded-2xl p-4 mb-4 text-center">
                 <p className="text-gray-700 text-sm italic">"{friend.bio || 'Former colleague, great mentor'}"</p>
               </div>
               
-              {/* Preferred email */}
+          
               <div className="flex items-center justify-center gap-2 text-sm mb-6">
                 <span className="text-gray-500">Preferred:</span>
                 <span className="text-gray-700 font-medium">email</span>
                 <button className="text-emerald-600 text-xs hover:underline">Edit</button>
               </div>
-              
-              {/* Snooze, Archive, Delete বাটন */}
+            
               <div className="flex flex-col gap-3 mt-4">
                 <button className="bg-white border border-gray-200 hover:bg-gray-50 text-gray-700 px-5 py-2.5 rounded-2xl font-medium text-sm transition-all w-full text-center">Snooze 2 Weeks</button>
                 <button className="bg-white border border-gray-200 hover:bg-gray-50 text-gray-700 px-5 py-2.5 rounded-2xl font-medium text-sm transition-all w-full text-center">Archive</button>
@@ -124,7 +122,7 @@ function FriendDetails() {
               </div>
             </div>
             
-            {/* ডান কলাম - আগের মতো অপরিবর্তিত */}
+         
             <div className="md:w-1/2 p-6">
               <div className="grid grid-cols-3 gap-4 mb-6">
                 <div className="bg-white border border-gray-100 rounded-2xl p-3 text-center shadow-sm">

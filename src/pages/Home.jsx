@@ -1,4 +1,4 @@
-// Home.jsx - Update the friend card section
+
 import { useNavigate } from 'react-router-dom';
 import friendsData from '../data/friends.json';
 import Footer from '../components/Footer';
@@ -13,7 +13,7 @@ function Home() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* Banner Section */}
+      
       <div className="bg-white pt-16 pb-20 border-b">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight mb-4">
@@ -27,7 +27,7 @@ function Home() {
           </button>
         </div>
       </div>
-      {/* Summary Cards */}
+      
       <div className="max-w-7xl mx-auto px-6 -mt-8 relative z-10 pb-12">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
           {[
@@ -43,7 +43,7 @@ function Home() {
           ))}
         </div>
       </div>
-      {/* Your Friends Section - Figma Style */}
+      
       <div className="max-w-7xl mx-auto px-6 pb-20">
         <h2 className="text-3xl font-semibold mb-10">Your Friends</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
@@ -53,7 +53,7 @@ function Home() {
               onClick={() => handleFriendClick(friend.id)}
               className="bg-white rounded-3xl overflow-hidden border border-gray-100 hover:shadow-xl transition-all group cursor-pointer"
             >
-              {/* Image */}
+              
               <div className="flex justify-center pt-6 pb-4">
                 <img
                   src={friend.picture}
@@ -61,13 +61,13 @@ function Home() {
                   className="w-24 h-24 rounded-full object-cover border-4 border-white shadow-md"
                 />
               </div>
-              {/* Content */}
+             
               <div className="px-5 pb-6 text-center">
                 <h3 className="font-semibold text-lg text-gray-900 mb-1">{friend.name}</h3>
                 <p className="text-sm text-gray-500 mb-5">
                   {friend.days_since_contact} days ago
                 </p>
-                {/* Tags */}
+                
                 <div className="flex flex-wrap justify-center gap-2 mb-6">
                   {friend.tags.map((tag, index) => (
                     <span
@@ -78,7 +78,7 @@ function Home() {
                     </span>
                   ))}
                 </div>
-                {/* Status Badge */}
+              
                 <div className={`inline-block px-5 py-1.5 text-xs font-semibold rounded-2xl ${
                   friend.status === 'overdue'
                     ? 'bg-red-100 text-red-700'
@@ -94,7 +94,7 @@ function Home() {
           ))}
         </div>
       </div>
-      {/* Footer */}
+      
       <Footer />
     </div>
   );
