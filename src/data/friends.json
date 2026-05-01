@@ -1,0 +1,104 @@
+{
+  "friends": [
+    {
+      "id": 1,
+      "name": "Rahim Ahmed",
+      "picture": "https://randomuser.me/api/portraits/men/32.jpg",
+      "email": "rahim.ahmed@email.com",
+      "days_since_contact": 18,
+      "status": "overdue",
+      "tags": ["college", "close friend"],
+      "bio": "My university roommate. We used to play cricket together every weekend."
+    },
+    {
+      "id": 2,
+      "name": "Sadia Khan",
+      "picture": "https://randomuser.me/api/portraits/women/44.jpg",
+      "email": "sadia.khan@email.com",
+      "days_since_contact": 7,
+      "status": "almost due",
+      "tags": ["work", "mentor"],
+      "bio": "My first boss at the previous company. Always inspires me."
+    },
+    {
+      "id": 3,
+      "name": "Tamim Hasan",
+      "picture": "https://randomuser.me/api/portraits/men/45.jpg",
+      "email": "tamim.hasan@email.com",
+      "days_since_contact": 3,
+      "status": "on-track",
+      "tags": ["school", "childhood"],
+      "bio": "Childhood best friend. We grew up in the same neighborhood."
+    },
+    {
+      "id": 4,
+      "name": "Nadia Islam",
+      "picture": "https://randomuser.me/api/portraits/women/65.jpg",
+      "email": "nadia.islam@email.com",
+      "days_since_contact": 25,
+      "status": "overdue",
+      "tags": ["family", "cousin"],
+      "bio": "My cousin from Chittagong. Very close to our family."
+    },
+    {
+      "id": 5,
+      "name": "Fahim Chowdhury",
+      "picture": "https://randomuser.me/api/portraits/men/67.jpg",
+      "email": "fahim.chowdhury@email.com",
+      "days_since_contact": 12,
+      "status": "almost due",
+      "tags": ["gym", "friend"],
+      "bio": "Gym buddy. We motivate each other to stay consistent."
+    },
+    {
+      "id": 6,
+      "name": "Priya Das",
+      "picture": "https://randomuser.me/api/portraits/women/22.jpg",
+      "email": "priya.das@email.com",
+      "days_since_contact": 4,
+      "status": "on-track",
+      "tags": ["work", "colleague"],
+      "bio": "Current team member. We collaborate on many projects."
+    },
+    {
+      "id": 7,
+      "name": "Shafiqul Alam",
+      "picture": "https://randomuser.me/api/portraits/men/51.jpg",
+      "email": "shafiqul.alam@email.com",
+      "days_since_contact": 42,
+      "status": "overdue",
+      "tags": ["neighbor", "old friend"],
+      "bio": "Our old neighbor. Very kind person."
+    },
+    {
+      "id": 8,
+      "name": "Meherun Nessa",
+      "picture": "https://randomuser.me/api/portraits/women/68.jpg",
+      "email": "meherun.nessa@email.com",
+      "days_since_contact": 9,
+      "status": "almost due",
+      "tags": ["family", "sister"],
+      "bio": "My elder sister. We talk almost every week."
+    },
+    {
+      "id": 9,
+      "name": "Arif Khan",
+      "picture": "https://randomuser.me/api/portraits/men/86.jpg",
+      "email": "arif.khan@email.com",
+      "days_since_contact": 31,
+      "status": "overdue",
+      "tags": ["college", "batchmate"],
+      "bio": "College batchmate. We were in the same study group."
+    },
+    {
+      "id": 10,
+      "name": "Sultana Parvin",
+      "picture": "https://randomuser.me/api/portraits/women/33.jpg",
+      "email": "sultana.parvin@email.com",
+      "days_since_contact": 15,
+      "status": "almost due",
+      "tags": ["work", "friend"],
+      "bio": "Colleague from my first job. Very supportive."
+    }
+  ]
+}
